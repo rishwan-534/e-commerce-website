@@ -1,0 +1,8 @@
+Best seller page opened
+Expected Title: 'https://www.bookswagon.com/promo-best-seller/best-seller/03AC998EBDC'
+Actual Title: 'https://www.bookswagon.com/promo-best-seller/best-seller/03AC998EBDC2'
+Assertion Failed Expected title 'https://www.bookswagon.com/promo-best-seller/best-seller/03AC998EBDC', but got 'https://www.bookswagon.com/promo-best-seller/best-seller/03AC998EBDC2'
+assert 'https://www.bookswagon.com/promo-best-seller/best-seller/03AC998EBDC' == 'https://www.bookswagon.com/promo-best-seller/best-seller/03AC998EBDC2'
+  - https://www.bookswagon.com/promo-best-seller/best-seller/03AC998EBDC2
+  ?                                                                     -
+  + https://www.bookswagon.com/promo-best-seller/best-seller/03AC998EBDC

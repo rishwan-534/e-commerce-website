@@ -1,0 +1,11 @@
+[32m2025-09-18 17:04:33,096 - conftest.py:[52] - [INFO] - --- Test run started. Logging to E:\SStack_B1\logs\logs_18_09_2025_17_04_33\log_18_09_2025_17_04_33.log ---[0m
+[32m2025-09-18 17:04:33,098 - base_test.py:[33] - [INFO] - --- Starting test: test_navigate_to_bestseller_page ---[0m
+[32m2025-09-18 17:04:33,113 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)[0m
+[32m2025-09-18 17:04:33,114 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: E:\SStack_B1\automation_chrome_profile[0m
+[32m2025-09-18 17:04:35,134 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.[0m
+[32m2025-09-18 17:04:38,723 - base_page.py:[101] - [INFO] - Successfully navigated to: https://www.bookswagon.com/[0m
+[32m2025-09-18 17:04:38,793 - base_page.py:[69] - [INFO] - Element is visible: ('css selector', '#ctl00_libestseller')[0m
+[32m2025-09-18 17:04:38,820 - base_page.py:[93] - [INFO] - Current page title: Online Bookstore | Buy Books Online | Read Books Online[0m
+[32m2025-09-18 17:04:40,938 - base_page.py:[38] - [INFO] - Successfully clicked element: ('css selector', '#ctl00_libestseller')[0m
+[32m2025-09-18 17:04:40,939 - home_page.py:[25] - [INFO] - Best seller page opened[0m
+[32m2025-09-18 17:04:40,983 - base_test.py:[61] - [INFO] - --- Finished test: test_navigate_to_bestseller_page ---[0m

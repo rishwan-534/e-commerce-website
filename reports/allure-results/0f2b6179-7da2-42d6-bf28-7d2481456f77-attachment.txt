@@ -1,0 +1,11 @@
+INFO     MyFrameworkLogger:base_test.py:33 --- Starting test: test_search_functionality ---
+INFO     MyFrameworkLogger:base_test.py:69 Setting up 'chrome' browser (Headless: False)
+INFO     MyFrameworkLogger:base_test.py:85 Using dedicated Chrome profile: E:\SStack_B1\automation_chrome_profile
+INFO     MyFrameworkLogger:base_test.py:107 Chrome WebDriver initialized with dedicated profile and popup suppression.
+INFO     MyFrameworkLogger:base_page.py:101 Successfully navigated to: https://www.bookswagon.com/
+INFO     MyFrameworkLogger:base_page.py:69 Element is visible: ('id', 'inputbar')
+INFO     MyFrameworkLogger:base_page.py:54 Successfully entered text into element: ('id', 'inputbar')
+INFO     MyFrameworkLogger:base_page.py:38 Successfully clicked element: ('id', 'btnTopSearch')
+INFO     MyFrameworkLogger:home_page.py:33 Searched for product: python programming
+INFO     MyFrameworkLogger:base_test.py:61 --- Finished test: test_search_functionality ---
+INFO     MyFrameworkLogger:conftest.py:54 --- Test run finished. ---

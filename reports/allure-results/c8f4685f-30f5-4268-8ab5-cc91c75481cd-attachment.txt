@@ -1,0 +1,11 @@
+[32m2025-09-18 17:04:45,581 - base_test.py:[33] - [INFO] - --- Starting test: test_search_functionality ---[0m
+[32m2025-09-18 17:04:45,596 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)[0m
+[32m2025-09-18 17:04:45,596 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: E:\SStack_B1\automation_chrome_profile[0m
+[32m2025-09-18 17:04:48,911 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.[0m
+[32m2025-09-18 17:04:51,595 - base_page.py:[101] - [INFO] - Successfully navigated to: https://www.bookswagon.com/[0m
+[32m2025-09-18 17:04:51,627 - base_page.py:[69] - [INFO] - Element is visible: ('id', 'inputbar')[0m
+[32m2025-09-18 17:04:51,803 - base_page.py:[54] - [INFO] - Successfully entered text into element: ('id', 'inputbar')[0m
+[32m2025-09-18 17:04:53,612 - base_page.py:[38] - [INFO] - Successfully clicked element: ('id', 'btnTopSearch')[0m
+[32m2025-09-18 17:04:53,613 - home_page.py:[33] - [INFO] - Searched for product: python programming[0m
+[32m2025-09-18 17:04:53,618 - base_test.py:[61] - [INFO] - --- Finished test: test_search_functionality ---[0m
+[32m2025-09-18 17:04:57,306 - conftest.py:[54] - [INFO] - --- Test run finished. ---[0m

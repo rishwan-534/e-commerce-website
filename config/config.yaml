@@ -1,0 +1,75 @@
+# config/config.yaml
+
+browser:
+  default: "chrome"
+  headless: false
+  implicit_wait: 10
+  page_load_timeout: 30
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(filename)s:[%(lineno)d] - [%(levelname)s] - %(message)s"
+  directory: "reports/logs"
+
+# Environment-specific settings for your application
+environments:
+  practice:
+    base_url: "https://testautomationpractice.blogspot.com/"
+    username: "N/A" # Not needed for this site
+    password: "N/A"
+  # The sample automation practice site
+  demo:
+    base_url: "https://www.saucedemo.com/"
+    username: "standard_user"
+    password: "secret_sauce"
+
+
+  qafox:
+    base_url: "https://tutorialsninja.com/demo/index.php?route=account/login"
+    username: "shammiobama@gmail.com"
+    password: "12345"
+
+
+  small_crm:
+    base_url: "http://49.249.28.218:8081/TestServer/Build/Small_CRM/admin/"
+    username: "admin"
+    password: "admin"
+
+
+  # Your actual development environment
+  dev:
+    base_url: "https://dev.example.com"
+    username: "dev_user"
+    password: "dev_pass"
+  
+  # Your actual staging environment
+  staging:
+    base_url: "https://staging.example.com"
+    username: "staging_user"
+    password: "staging_pass"
+  
+  # Your actual production environment
+  prod:
+    base_url: "https://example.com"
+    username: "prod_user"
+    password: "prod_pass"
+
+  # Shopperstack environment details
+  shopperstack:
+    base_url: "https://shoppersstack.com/"
+    username: "donaldduck@gmail.com"
+    password: "Donald@duck1"
+
+  register:
+    base_url: "https://shoppersstack.com/"
+    username: "Samir"
+    lastname: "Khan"
+    phone: "9975689563"
+    email: "qaja123@gmail.com"
+    password: "Chuchu007@2"
+    cnfpassword: "Chuchu007@2"
+
+  Bookswagon:
+    base_url: "https://www.bookswagon.com/"
+    username: "6383160487"
+    password: "15ma@1456"

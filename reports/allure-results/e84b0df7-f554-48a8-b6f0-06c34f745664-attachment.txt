@@ -1,0 +1,11 @@
+INFO     MyFrameworkLogger:conftest.py:52 --- Test run started. Logging to E:\SStack_B1\logs\logs_18_09_2025_17_04_33\log_18_09_2025_17_04_33.log ---
+INFO     MyFrameworkLogger:base_test.py:33 --- Starting test: test_navigate_to_bestseller_page ---
+INFO     MyFrameworkLogger:base_test.py:69 Setting up 'chrome' browser (Headless: False)
+INFO     MyFrameworkLogger:base_test.py:85 Using dedicated Chrome profile: E:\SStack_B1\automation_chrome_profile
+INFO     MyFrameworkLogger:base_test.py:107 Chrome WebDriver initialized with dedicated profile and popup suppression.
+INFO     MyFrameworkLogger:base_page.py:101 Successfully navigated to: https://www.bookswagon.com/
+INFO     MyFrameworkLogger:base_page.py:69 Element is visible: ('css selector', '#ctl00_libestseller')
+INFO     MyFrameworkLogger:base_page.py:93 Current page title: Online Bookstore | Buy Books Online | Read Books Online
+INFO     MyFrameworkLogger:base_page.py:38 Successfully clicked element: ('css selector', '#ctl00_libestseller')
+INFO     MyFrameworkLogger:home_page.py:25 Best seller page opened
+INFO     MyFrameworkLogger:base_test.py:61 --- Finished test: test_navigate_to_bestseller_page ---

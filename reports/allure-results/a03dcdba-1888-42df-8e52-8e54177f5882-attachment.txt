@@ -1,0 +1,8 @@
+2025-09-18 17:04:33,113 - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-09-18 17:04:33,114 - [INFO] - Using dedicated Chrome profile: E:\SStack_B1\automation_chrome_profile
+2025-09-18 17:04:35,134 - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-09-18 17:04:38,723 - [INFO] - Successfully navigated to: https://www.bookswagon.com/
+2025-09-18 17:04:38,793 - [INFO] - Element is visible: ('css selector', '#ctl00_libestseller')
+2025-09-18 17:04:38,820 - [INFO] - Current page title: Online Bookstore | Buy Books Online | Read Books Online
+2025-09-18 17:04:40,938 - [INFO] - Successfully clicked element: ('css selector', '#ctl00_libestseller')
+2025-09-18 17:04:40,939 - [INFO] - Best seller page opened
